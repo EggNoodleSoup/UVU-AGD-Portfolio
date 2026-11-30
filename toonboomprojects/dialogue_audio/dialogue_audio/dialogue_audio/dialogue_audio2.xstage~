@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project  source="Harmony Premium (HarmonyPremium.exe) version 27.0.0 build 25340 2026-06-18 11:38:26" version="2700" build="25340" date="Sun Nov 29 23:41:53 2026" timeMsec="1796020913139" username="kupka" realUsername="kupka" creator="harmony">
+<project  source="Harmony Premium (HarmonyPremium.exe) version 25.0.0 build 23967 2025-06-05 18:44:20" version="2500" build="23967" date="Mon Nov 30 11:29:33 2026" timeMsec="1796063373228" username="11016295" realUsername="11016295" creator="harmony">
  <elements>
   <element id="1" elementName="Drawing" elementFolder="Drawing" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
@@ -108,6 +108,60 @@
     <dwg name="3"/>
     <dwg name="4"/>
     <dwg name="5"/>
+    <dwg name="6"/>
+    <dwg name="7"/>
+    <dwg name="8"/>
+    <dwg name="9"/>
+    <dwg name="10"/>
+    <dwg name="11"/>
+    <dwg name="12"/>
+    <dwg name="13"/>
+    <dwg name="14"/>
+    <dwg name="15"/>
+    <dwg name="16"/>
+    <dwg name="17"/>
+    <dwg name="18"/>
+    <dwg name="19"/>
+    <dwg name="20"/>
+    <dwg name="21"/>
+    <dwg name="22"/>
+    <dwg name="23"/>
+    <dwg name="24"/>
+    <dwg name="25"/>
+    <dwg name="26"/>
+    <dwg name="27"/>
+    <dwg name="28"/>
+    <dwg name="29"/>
+    <dwg name="30"/>
+    <dwg name="31"/>
+    <dwg name="32"/>
+    <dwg name="33"/>
+    <dwg name="34"/>
+    <dwg name="35"/>
+    <dwg name="36"/>
+    <dwg name="37"/>
+    <dwg name="38"/>
+    <dwg name="39"/>
+    <dwg name="40"/>
+    <dwg name="41"/>
+    <dwg name="42"/>
+    <dwg name="43"/>
+    <dwg name="44"/>
+    <dwg name="45"/>
+    <dwg name="46"/>
+    <dwg name="47"/>
+    <dwg name="48"/>
+    <dwg name="49"/>
+    <dwg name="50"/>
+    <dwg name="51"/>
+    <dwg name="52"/>
+    <dwg name="53"/>
+    <dwg name="54"/>
+    <dwg name="55"/>
+    <dwg name="56"/>
+    <dwg name="57"/>
+    <dwg name="58"/>
+    <dwg name="59"/>
    </drawings>
   </element>
  </elements>
@@ -132,7 +186,7 @@
  <scenes>
   <scene name="Top" id="0d5cbc940e30155f" nbframes="241" startFrame="1" stopFrame="241">
    <columns>
-    <column type="0" name="Drawing" display="false" displayOrder="0" width="100" anonymous="true" id="1">
+    <column type="0" name="Drawing" displayOrder="0" width="100" anonymous="true" id="1">
      <elementSeq exposures="1-2" val="1" id="1"/>
      <elementSeq exposures="11-105" val="3" id="1"/>
      <elementSeq exposures="106-156" val="4" id="1"/>
@@ -148,7 +202,7 @@
      <elementSeq exposures="8,19-20" val="l" id="2"/>
      <elementSeq exposures="9,54-58,69-70,174-175" val="f_v" id="2"/>
     </column>
-    <column type="0" name="ATV-0DF45C0BBCB094D60E33C082" displayOrder="0" width="100" anonymous="true" id="3">
+    <column type="0" name="ATV-0DF45C0BBCB094D60E33C082" display="false" displayOrder="0" width="100" anonymous="true" id="3">
      <elementSeq exposures="17-20" val="20" id="3"/>
      <elementSeq exposures="37-42,157-162" val="1" id="3"/>
      <elementSeq exposures="43-49" val="2" id="3"/>
@@ -170,7 +224,7 @@
      <elementSeq exposures="181-186" val="18" id="3"/>
      <elementSeq exposures="187-241" val="19" id="3"/>
     </column>
-    <column type="0" name="ATV-0DDA5D254BCB1BF367903190" displayOrder="0" width="100" anonymous="true" id="4">
+    <column type="0" name="ATV-0DDA5D254BCB1BF367903190" display="false" displayOrder="0" width="100" anonymous="true" id="4">
      <elementSeq exposures="1-4" val="3" id="4"/>
      <elementSeq exposures="5-6" val="34" id="4"/>
      <elementSeq exposures="7-8" val="35" id="4"/>
@@ -219,11 +273,61 @@
      </soundSequence>
     </column>
     <column type="0" name="ATV-0D085FF75DF278F8F4B8B5A4" displayOrder="0" width="100" anonymous="true" id="6">
-     <elementSeq exposures="1-4" val="1" id="6"/>
-     <elementSeq exposures="15-16" val="2" id="6"/>
-     <elementSeq exposures="17-18" val="4" id="6"/>
-     <elementSeq exposures="19-20" val="5" id="6"/>
-     <elementSeq exposures="21-33" val="3" id="6"/>
+     <elementSeq exposures="1-2" val="1" id="6"/>
+     <elementSeq exposures="3-4" val="20" id="6"/>
+     <elementSeq exposures="5-6" val="6" id="6"/>
+     <elementSeq exposures="7-8" val="18" id="6"/>
+     <elementSeq exposures="9-10" val="19" id="6"/>
+     <elementSeq exposures="11-12" val="8" id="6"/>
+     <elementSeq exposures="13-14" val="9" id="6"/>
+     <elementSeq exposures="15-16" val="7" id="6"/>
+     <elementSeq exposures="17-18" val="26" id="6"/>
+     <elementSeq exposures="19-20" val="4" id="6"/>
+     <elementSeq exposures="21-31" val="3" id="6"/>
+     <elementSeq exposures="32-33" val="22" id="6"/>
+     <elementSeq exposures="34-35" val="21" id="6"/>
+     <elementSeq exposures="36-37" val="24" id="6"/>
+     <elementSeq exposures="38-39" val="10" id="6"/>
+     <elementSeq exposures="40-49" val="14" id="6"/>
+     <elementSeq exposures="50-54" val="34" id="6"/>
+     <elementSeq exposures="55-56" val="30" id="6"/>
+     <elementSeq exposures="57-58" val="28" id="6"/>
+     <elementSeq exposures="59-60" val="29" id="6"/>
+     <elementSeq exposures="61-62" val="31" id="6"/>
+     <elementSeq exposures="63-66" val="25" id="6"/>
+     <elementSeq exposures="67-68" val="33" id="6"/>
+     <elementSeq exposures="69-70" val="32" id="6"/>
+     <elementSeq exposures="71-72" val="37" id="6"/>
+     <elementSeq exposures="73-74" val="36" id="6"/>
+     <elementSeq exposures="75-76" val="35" id="6"/>
+     <elementSeq exposures="77-78" val="38" id="6"/>
+     <elementSeq exposures="79-84" val="39" id="6"/>
+     <elementSeq exposures="85-86" val="41" id="6"/>
+     <elementSeq exposures="87-88" val="40" id="6"/>
+     <elementSeq exposures="89-97" val="11" id="6"/>
+     <elementSeq exposures="98-100" val="42" id="6"/>
+     <elementSeq exposures="101-103" val="12" id="6"/>
+     <elementSeq exposures="104-131" val="43" id="6"/>
+     <elementSeq exposures="132-133" val="46" id="6"/>
+     <elementSeq exposures="134-135" val="44" id="6"/>
+     <elementSeq exposures="136-137" val="45" id="6"/>
+     <elementSeq exposures="138-139" val="13" id="6"/>
+     <elementSeq exposures="140-141" val="48" id="6"/>
+     <elementSeq exposures="142-146" val="47" id="6"/>
+     <elementSeq exposures="147-148" val="50" id="6"/>
+     <elementSeq exposures="149-150" val="53" id="6"/>
+     <elementSeq exposures="151-152" val="49" id="6"/>
+     <elementSeq exposures="153-154,161-162" val="54" id="6"/>
+     <elementSeq exposures="155-156,159-160" val="52" id="6"/>
+     <elementSeq exposures="157-158" val="51" id="6"/>
+     <elementSeq exposures="163-164" val="55" id="6"/>
+     <elementSeq exposures="165-166" val="57" id="6"/>
+     <elementSeq exposures="167-168" val="56" id="6"/>
+     <elementSeq exposures="169-170" val="58" id="6"/>
+     <elementSeq exposures="171-173" val="59" id="6"/>
+     <elementSeq exposures="174-175" val="16" id="6"/>
+     <elementSeq exposures="176-177" val="17" id="6"/>
+     <elementSeq exposures="195-197,232-241" val="15" id="6"/>
     </column>
    </columns>
    <options>
@@ -404,7 +508,6 @@
        <tileHorizontal val="false"/>
        <tileVertical val="false"/>
        <framerate val="-1" defaultValue="-1"/>
-       <useFileUnits val="true"/>
       </attrs>
      </module>
      <module type="COLOR_CARD" name="Colour-Card" pos="0,0,5" publishUnderTab="Colour-Card">
@@ -535,11 +638,12 @@
        <tileHorizontal val="false"/>
        <tileVertical val="false"/>
        <framerate val="24" defaultValue="-1"/>
-       <useFileUnits val="true"/>
       </attrs>
      </module>
      <module type="READ" name="Drawing_2" pos="0,0,3" publishUnderTab="Drawing_2">
       <options>
+       <disabled val="true"/>
+       <locked val="true"/>
        <collapsed val="false"/>
        <version val="1"/>
       </options>
@@ -649,11 +753,11 @@
        <tileHorizontal val="false"/>
        <tileVertical val="false"/>
        <framerate val="24" defaultValue="-1"/>
-       <useFileUnits val="true"/>
       </attrs>
      </module>
      <module type="READ" name="Drawing_3" pos="0,0,2" publishUnderTab="Drawing_3">
       <options>
+       <disabled val="true"/>
        <collapsed val="false"/>
        <version val="1"/>
       </options>
@@ -763,7 +867,6 @@
        <tileHorizontal val="false"/>
        <tileVertical val="false"/>
        <framerate val="24" defaultValue="-1"/>
-       <useFileUnits val="true"/>
       </attrs>
      </module>
      <module type="READ" name="sketch" pos="0,0,1" publishUnderTab="sketch">
@@ -877,7 +980,6 @@
        <tileHorizontal val="false"/>
        <tileVertical val="false"/>
        <framerate val="24" defaultValue="-1"/>
-       <useFileUnits val="true"/>
       </attrs>
      </module>
     </nodeslist>
@@ -939,7 +1041,7 @@
  </timeline>
  <metas>
   <meta type="checksumValidation" name="checksumValidation" creator="Harmony Premium" version="1.0">
-   <value data="6F0000000000000003030E45A9844D4D0623ECE64C20E320337E2DEB31D0232056DF285394F1C4ED9D9A1C1D66633883178E75EC481E5A480D4D99241D070073A16686F2524EA0FE7C8D40F79D0F36E273C18C6B777ADAEE3C9ABF1EBB2D05B7770ECD15690C47AA27C18BBF64CA269FB12B37CD2823375B0200002D2D2D2D2D424547494E2043455254494649434154452D2D2D2D2D0A4D4949426B5443422B3641444167454341674945306A414E42676B71686B694739773042415155464144412B4D517377435159445651514745774A44515445500A4D4130474131554543424D475558566C596D566A4D52347748415944565151444578567361574E6C626E4E6C6369353062323975596D39766253356A623230770A4868634E4D6A55784D6A45324D4445304E544D7A5768634E4D7A55784D6A45314D4445304E544D7A576A416A4D517377435159445651514745774A44515445550A4D424947413155454177774C56305643587A49794E44417A4D7A67775844414E42676B71686B6947397730424151454641414E4C41444249416B45416C632F470A7058466F495A39744A6544534D4531756C62596157684172704F36396444355857447266506178794A7A58686F72776B4F6D50777673467951505A4D6D72476E0A6E6435576E69326F2F48716C366B614E72774944415141424D413047435371475349623344514542425155414134474241444172324F70694E2B4C6A455265560A4F2F434D65702B526657764337346454496966794B78574777387263757A5541624251796A5676574531623263784E30415A3368634F704B716E49666164464D0A424B58736575673043722B7A53366F43722F4B53715A65317A54666438443967494D367474526572714B584D6232704C75694B614D35754C514B6777344238690A496C555372374A6A48437749764E6D676D3831345A472B306A726F370A2D2D2D2D2D454E442043455254494649434154452D2D2D2D2D0A4000000048F9E04CCC11833829E2DE8DE47A06CAF9C3DC795090367B60CDC46427702BF1C81318BBE27F3715D75063B6CD0E00240D2C00C233C9A8FFD11997864CBC6453"/>
+   <value data="6F000000000000000303A8E30F22EBEBA0854A40EA86458695D88B4D97768586F0798EF53257624B3B3CBABBC0C59E25B128D34AEEB8FCEEABEB3F82BBA1A6D507C02054F4E80658DA2BE6513BA99044D5672ACDD1DC7C489A3C19B81D8BA311D1A86BB3CFAAE10C81672D19C26C8039178D916B8E85916B0200002D2D2D2D2D424547494E2043455254494649434154452D2D2D2D2D0A4D4949426E444343415157674177494241674943424E49774451594A4B6F5A496876634E4151454642514177506A454C4D416B474131554542684D43513045780A447A414E42674E5642416754426C46315A574A6C597A45654D4277474131554541784D5662476C6A5A57357A5A58497564473976626D4A7662323075593239740A4D423458445449324D444D784F5445324D5445784F566F5844544D324D444D784E7A45324D5445784F566F774C54454C4D416B474131554542684D43513045780A486A416342674E5642414D4D46564E47587A41774D576F774D4441774D44424D5958564662554642536A42634D413047435371475349623344514542415155410A413073414D4567435151446371555161785869466871643830497059547763495855496846724A4D7731706151384D5A4A5A4F68475A4A69783763496A3270620A315757637157744F435658517961333056706F36467A75537362453646516B5641674D42414145774451594A4B6F5A496876634E4151454642514144675945410A4D756F4541322F746A79582F615952494B34774178365774444636676D6267567134566E7A755A714352356574527676496E6146305A6B5A47457741497A42450A6D47414D767A4755574867512B73545A384D3269764431396F724179484366637258335230584273765A72754C446E414C50425773373555777136567762726E0A7A64376A3043625A2B77416266325765644831654E7358644F514A4A67333978776B554D4D537761322B6B3D0A2D2D2D2D2D454E442043455254494649434154452D2D2D2D2D0A40000000B92E5CE901EC8E25968DB57AC1B07F57EFB795E350315C79218C926998FC982DCCE8B19215F58A2C09ED147A19EC57005374CD2B562BE3E31AD209AB9518B6B1"/>
   </meta>
  </metas>
 </project>
