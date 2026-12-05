@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project  source="Harmony Premium (HarmonyPremium.exe) version 27.0.0 build 25340 2026-06-18 11:38:26" version="2700" build="25340" date="Mon Nov 30 11:50:29 2026" timeMsec="1796064629402" username="kupka" realUsername="kupka" creator="harmony">
+<project  source="Harmony Premium (HarmonyPremium.exe) version 27.0.0 build 25340 2026-06-18 11:38:26" version="2700" build="25340" date="Wed Dec 2 09:48:31 2026" timeMsec="1796230111779" username="kupka" realUsername="kupka" creator="harmony">
  <elements>
   <element id="1" elementName="Drawing" elementFolder="Drawing" pixmapFormat="2" scanType="2" fieldChart="12" vectorType="2" rootFolder="elements">
    <drawings>
@@ -162,6 +162,25 @@
     <dwg name="57"/>
     <dwg name="58"/>
     <dwg name="59"/>
+    <dwg name="60"/>
+    <dwg name="61"/>
+    <dwg name="62"/>
+    <dwg name="63"/>
+    <dwg name="64"/>
+    <dwg name="65"/>
+    <dwg name="66"/>
+    <dwg name="67"/>
+    <dwg name="68"/>
+    <dwg name="69"/>
+    <dwg name="70"/>
+    <dwg name="71"/>
+    <dwg name="72"/>
+    <dwg name="73"/>
+    <dwg name="74"/>
+    <dwg name="75"/>
+    <dwg name="76"/>
+    <dwg name="77"/>
+    <dwg name="78"/>
    </drawings>
   </element>
  </elements>
@@ -193,14 +212,14 @@
     </column>
     <column type="0" name="ATV-0D3C5CC3BCE8947A0E31E5DC" displayOrder="0" width="100" anonymous="true" id="2">
      <elementSeq exposures="1,11-16,21-36,89-156" val="m_b_p" id="2"/>
-     <elementSeq exposures="2,50-53,59-66,67-68,73-74,80-81,84-86,163-164,170-171,173,181-183" val="a_i" id="2"/>
+     <elementSeq exposures="2,50-53,59-66,67-68,73-74,80-81,84-86,163-164,169-170,179-180" val="a_i" id="2"/>
      <elementSeq exposures="3,45-46,187-241" val="e" id="2"/>
-     <elementSeq exposures="4,40-42,47-49,160-162,176-177" val="o" id="2"/>
-     <elementSeq exposures="5,77-79,166,178" val="u" id="2"/>
-     <elementSeq exposures="6,17-18,37-39,43-44,75-76,82-83,87-88,157-159,165,167-169,172,179-180,184-186" val="c_d_g_k_n_r_s_th_y_z_" id="2"/>
+     <elementSeq exposures="4,40-42,47-49,160-162,175-176" val="o" id="2"/>
+     <elementSeq exposures="5,77-79,177-178" val="u" id="2"/>
+     <elementSeq exposures="6,17-18,37-39,43-44,75-76,82-83,87-88,157-159,165-166,167-168,171-172,181-186" val="c_d_g_k_n_r_s_th_y_z_" id="2"/>
      <elementSeq exposures="7,71-72" val="w_q" id="2"/>
      <elementSeq exposures="8,19-20" val="l" id="2"/>
-     <elementSeq exposures="9,54-58,69-70,174-175" val="f_v" id="2"/>
+     <elementSeq exposures="9,54-58,69-70,173-174" val="f_v" id="2"/>
     </column>
     <column type="0" name="ATV-0DF45C0BBCB094D60E33C082" displayOrder="0" width="100" anonymous="true" id="3">
      <elementSeq exposures="17-20" val="20" id="3"/>
@@ -224,7 +243,7 @@
      <elementSeq exposures="181-186" val="18" id="3"/>
      <elementSeq exposures="187-241" val="19" id="3"/>
     </column>
-    <column type="0" name="ATV-0DDA5D254BCB1BF367903190" displayOrder="0" width="100" anonymous="true" id="4">
+    <column type="0" name="ATV-0DDA5D254BCB1BF367903190" display="false" displayOrder="0" width="100" anonymous="true" id="4">
      <elementSeq exposures="1-4" val="3" id="4"/>
      <elementSeq exposures="5-6" val="34" id="4"/>
      <elementSeq exposures="7-8" val="35" id="4"/>
@@ -288,9 +307,12 @@
      <elementSeq exposures="34-35" val="21" id="6"/>
      <elementSeq exposures="36-37" val="24" id="6"/>
      <elementSeq exposures="38-39" val="10" id="6"/>
-     <elementSeq exposures="40-49" val="14" id="6"/>
-     <elementSeq exposures="50-54" val="34" id="6"/>
-     <elementSeq exposures="55-56" val="30" id="6"/>
+     <elementSeq exposures="40-42" val="14" id="6"/>
+     <elementSeq exposures="43-44" val="72" id="6"/>
+     <elementSeq exposures="45-46" val="73" id="6"/>
+     <elementSeq exposures="47-49" val="34" id="6"/>
+     <elementSeq exposures="50-53" val="74" id="6"/>
+     <elementSeq exposures="54-56" val="30" id="6"/>
      <elementSeq exposures="57-58" val="28" id="6"/>
      <elementSeq exposures="59-60" val="29" id="6"/>
      <elementSeq exposures="61-62" val="31" id="6"/>
@@ -300,11 +322,13 @@
      <elementSeq exposures="71-72" val="37" id="6"/>
      <elementSeq exposures="73-74" val="36" id="6"/>
      <elementSeq exposures="75-76" val="35" id="6"/>
-     <elementSeq exposures="77-78" val="38" id="6"/>
-     <elementSeq exposures="79-84" val="39" id="6"/>
-     <elementSeq exposures="85-86" val="41" id="6"/>
+     <elementSeq exposures="77-79" val="38" id="6"/>
+     <elementSeq exposures="80-81" val="39" id="6"/>
+     <elementSeq exposures="82-83" val="60" id="6"/>
+     <elementSeq exposures="84-86" val="41" id="6"/>
      <elementSeq exposures="87-88" val="40" id="6"/>
-     <elementSeq exposures="89-97" val="11" id="6"/>
+     <elementSeq exposures="89-90" val="11" id="6"/>
+     <elementSeq exposures="91-97" val="61" id="6"/>
      <elementSeq exposures="98-100" val="42" id="6"/>
      <elementSeq exposures="101-103" val="12" id="6"/>
      <elementSeq exposures="104-131" val="43" id="6"/>
@@ -313,21 +337,30 @@
      <elementSeq exposures="136-137" val="45" id="6"/>
      <elementSeq exposures="138-139" val="13" id="6"/>
      <elementSeq exposures="140-141" val="48" id="6"/>
-     <elementSeq exposures="142-146" val="47" id="6"/>
-     <elementSeq exposures="147-148" val="50" id="6"/>
-     <elementSeq exposures="149-150" val="53" id="6"/>
-     <elementSeq exposures="151-152" val="49" id="6"/>
-     <elementSeq exposures="153-154,161-162" val="54" id="6"/>
-     <elementSeq exposures="155-156,159-160" val="52" id="6"/>
+     <elementSeq exposures="142-148" val="47" id="6"/>
+     <elementSeq exposures="149-152" val="50" id="6"/>
+     <elementSeq exposures="153-154" val="53" id="6"/>
+     <elementSeq exposures="155-156" val="49" id="6"/>
      <elementSeq exposures="157-158" val="51" id="6"/>
-     <elementSeq exposures="163-164" val="55" id="6"/>
+     <elementSeq exposures="159-160" val="52" id="6"/>
+     <elementSeq exposures="161-162" val="54" id="6"/>
+     <elementSeq exposures="163-164" val="69" id="6"/>
      <elementSeq exposures="165-166" val="57" id="6"/>
      <elementSeq exposures="167-168" val="56" id="6"/>
      <elementSeq exposures="169-170" val="58" id="6"/>
-     <elementSeq exposures="171-173" val="59" id="6"/>
-     <elementSeq exposures="174-175" val="16" id="6"/>
-     <elementSeq exposures="176-177" val="17" id="6"/>
-     <elementSeq exposures="195-197,232-241" val="15" id="6"/>
+     <elementSeq exposures="171-172" val="59" id="6"/>
+     <elementSeq exposures="173-174" val="16" id="6"/>
+     <elementSeq exposures="175-176" val="17" id="6"/>
+     <elementSeq exposures="177-178" val="62" id="6"/>
+     <elementSeq exposures="179-180" val="63" id="6"/>
+     <elementSeq exposures="181-182" val="64" id="6"/>
+     <elementSeq exposures="183-186" val="71" id="6"/>
+     <elementSeq exposures="187-188" val="65" id="6"/>
+     <elementSeq exposures="189-190" val="78" id="6"/>
+     <elementSeq exposures="191-192" val="67" id="6"/>
+     <elementSeq exposures="193-197" val="77" id="6"/>
+     <elementSeq exposures="198-200,204-206,210-212,216-218,222-224,228-231" val="68" id="6"/>
+     <elementSeq exposures="201-203,207-209,213-215,219-221,225-227,232-241,262-271" val="15" id="6"/>
     </column>
    </columns>
    <options>
@@ -759,6 +792,7 @@
      </module>
      <module type="READ" name="Drawing_3" pos="0,0,2" publishUnderTab="Drawing_3">
       <options>
+       <disabled val="true"/>
        <collapsed val="false"/>
        <version val="1"/>
       </options>
@@ -1044,7 +1078,7 @@
  </timeline>
  <metas>
   <meta type="checksumValidation" name="checksumValidation" creator="Harmony Premium" version="1.0">
-   <value data="6F000000000000000303E1AA466BA2A2E9CC0309A3CF0CCFDC91C204DE3FCCCFB930C7BC7B1E2B027275F3F2898CD76CF8619A03A7F1B5A7E2A276CBF2E8EF9C4E89691DBDA14F119362AF1872E0D90D9C2E638498953501D37550F154C2EA5898E122FA86E3A845C82E64508B25C9705EC4D822C7CCD85B0200002D2D2D2D2D424547494E2043455254494649434154452D2D2D2D2D0A4D4949426B5443422B3641444167454341674945306A414E42676B71686B694739773042415155464144412B4D517377435159445651514745774A44515445500A4D4130474131554543424D475558566C596D566A4D52347748415944565151444578567361574E6C626E4E6C6369353062323975596D39766253356A623230770A4868634E4D6A55784D6A45324D4445304E544D7A5768634E4D7A55784D6A45314D4445304E544D7A576A416A4D517377435159445651514745774A44515445550A4D424947413155454177774C56305643587A49794E44417A4D7A67775844414E42676B71686B6947397730424151454641414E4C41444249416B45416C632F470A7058466F495A39744A6544534D4531756C62596157684172704F36396444355857447266506178794A7A58686F72776B4F6D50777673467951505A4D6D72476E0A6E6435576E69326F2F48716C366B614E72774944415141424D413047435371475349623344514542425155414134474241444172324F70694E2B4C6A455265560A4F2F434D65702B526657764337346454496966794B78574777387263757A5541624251796A5676574531623263784E30415A3368634F704B716E49666164464D0A424B58736575673043722B7A53366F43722F4B53715A65317A54666438443967494D367474526572714B584D6232704C75694B614D35754C514B6777344238690A496C555372374A6A48437749764E6D676D3831345A472B306A726F370A2D2D2D2D2D454E442043455254494649434154452D2D2D2D2D0A4000000053120B514F81734395019726F6CA7022A1BCC07217B1FEB446F127BEBB14DD609C057DE22192D903D92862DB9472F1F2E13144EFB55F0B8D02F122B45AB1D7A7"/>
+   <value data="6F000000000000000303B9F21E33FAFAB1945B51FB97549784C99A5C86679497E1689FE42346735A2A2DABAAD1D48F34A039C25BFFA9EDFFBAFA2E93AAB0B7C416D13145E5F91749CB3AF7402AB88155C4763BDCC0CD6D598B2D08A90C9AB200C0B97AA2DEBBF01D90763C08D37D9128069C807A9F94805B0200002D2D2D2D2D424547494E2043455254494649434154452D2D2D2D2D0A4D4949426B5443422B3641444167454341674945306A414E42676B71686B694739773042415155464144412B4D517377435159445651514745774A44515445500A4D4130474131554543424D475558566C596D566A4D52347748415944565151444578567361574E6C626E4E6C6369353062323975596D39766253356A623230770A4868634E4D6A55784D6A45324D4445304E544D7A5768634E4D7A55784D6A45314D4445304E544D7A576A416A4D517377435159445651514745774A44515445550A4D424947413155454177774C56305643587A49794E44417A4D7A67775844414E42676B71686B6947397730424151454641414E4C41444249416B45416C632F470A7058466F495A39744A6544534D4531756C62596157684172704F36396444355857447266506178794A7A58686F72776B4F6D50777673467951505A4D6D72476E0A6E6435576E69326F2F48716C366B614E72774944415141424D413047435371475349623344514542425155414134474241444172324F70694E2B4C6A455265560A4F2F434D65702B526657764337346454496966794B78574777387263757A5541624251796A5676574531623263784E30415A3368634F704B716E49666164464D0A424B58736575673043722B7A53366F43722F4B53715A65317A54666438443967494D367474526572714B584D6232704C75694B614D35754C514B6777344238690A496C555372374A6A48437749764E6D676D3831345A472B306A726F370A2D2D2D2D2D454E442043455254494649434154452D2D2D2D2D0A400000002E327BBF1C10C2B938EC984CFF01370FFA2C48E1D87FDE3BAFA55BB6CB3BC3CE9467079FEE6F0F546E19647DDAD619A0F030D6894F26B2DF5A2564B20286A6DD"/>
   </meta>
  </metas>
 </project>
